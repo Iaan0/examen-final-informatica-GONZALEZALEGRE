@@ -1,6 +1,6 @@
 # Síntesis (NotebookLM)
 
-**Pregunta de tu consigna:** la pregunta de tu módulo (figura en tu consigna de la carpeta `consignas/`).
+**¿A quién le vendemos y cómo lo comunicamos?**
 
 ## Qué tenés que hacer
 1. Pedile a NotebookLM que arme una **síntesis** orientada a esa pregunta, a partir de las fuentes de tu cuaderno.
