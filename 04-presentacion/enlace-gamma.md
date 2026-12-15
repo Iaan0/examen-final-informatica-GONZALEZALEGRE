@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **[Enlace público de Gamma](https://gamma.app/docs/Marketing-Digital-Plan-de-lanzamiento-digital-f8frfueq0jxwwr3)**
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
