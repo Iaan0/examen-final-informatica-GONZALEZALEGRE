@@ -1,3 +1,4 @@
+[Sintesis.docx](https://github.com/user-attachments/files/36406603/Sintesis.docx)
 # Síntesis (NotebookLM)
 
 **¿A quién le vendemos y cómo lo comunicamos?**
