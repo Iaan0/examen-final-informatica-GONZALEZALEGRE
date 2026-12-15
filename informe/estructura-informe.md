@@ -1,3 +1,4 @@
+
 # Estructura del informe
 
 Informe de **1 a 2 páginas** con estas secciones:
@@ -8,4 +9,4 @@ Informe de **1 a 2 páginas** con estas secciones:
 4. **Recomendación final**
 
 ## Entrega
-Subí a esta carpeta **únicamente** el archivo `informe.docx`.
+Subí a esta carpeta **únicamente** el archivo [informe.docx](https://github.com/user-attachments/files/36407050/informe.docx)
